@@ -1,0 +1,65 @@
+name: procopy
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+    # flutter_animate: ^4.5.2
+  flutter_svg: ^2.2.1
+  # google_fonts: ^6.3.2
+  intl: ^0.20.2
+  fl_chart: ^0.69.0
+  lottie: ^3.3.1
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.3
+  shimmer: ^3.0.0
+  sqflite: ^2.3.0
+  firebase_core: ^4.2.0
+  cloud_firestore: ^6.0.3
+  carousel_slider: ^5.1.1
+  speech_to_text: ^7.3.0
+  google_fonts: ^6.3.2
+  url_launcher: ^6.3.2
+  permission_handler: ^12.0.1
+  cached_network_image: ^3.4.1
+  mobile_scanner: ^7.1.3
+  google_maps_flutter: ^2.13.1
+  form_builder_image_picker: ^4.3.1
+  flutter_form_builder: ^10.0.1
+  file_picker: ^10.3.3
+  google_generative_ai: ^0.4.7
+  flutter_tts: ^4.2.3
+  font_awesome_flutter: ^10.9.1
+  google_sign_in: ^6.2.1
+  firebase_auth: ^6.1.1
+  animated_text_kit: ^4.3.0
+  marquee: ^2.3.0
+  qr_flutter: ^4.1.0
+  language_detector: ^1.0.1
+  geolocator: ^14.0.2
+  firebase_database: ^12.0.3
+  syncfusion_flutter_pdfviewer: ^31.1.19
+  webview_flutter: ^4.13.0
+  razorpay_flutter: ^1.4.0
+  image_picker: ^1.2.0
+  flutter_animate: ^4.5.2
+path: ^1.9.0
+fl_chart: ^0.66.2
+carousel_slider: ^4.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/pro.jpg
+    - assets/
+    - assets/lottie/AI Robot.json
